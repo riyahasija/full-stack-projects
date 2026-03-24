@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\RIYA\Full stack webdev\backend\test.py", line 4, in <module>
+    import app.main
+  File "C:\Users\RIYA\Full stack webdev\backend\app\main.py", line 6, in <module>
+    from routers import auth, subscriptions, alerts, analytics, budget_router, export
+  File "C:\Users\RIYA\Full stack webdev\backend\routers\auth.py", line 61
+    class GoogleOAuthRequest(from pydantic import BaseModel):
+                             ^^^^
+SyntaxError: invalid syntax
